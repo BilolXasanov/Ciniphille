@@ -1,0 +1,74 @@
+.infobox{
+  margin-top: 30px;
+  height: 0;
+  position: relative;
+  overflow: hidden;
+  transition: 500ms;
+
+  &.active{
+    height: 700px;
+  }
+  &__close{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    background: rgba(20, 20, 20, 0.7);
+    border-radius: 50%;
+    cursor: pointer;
+    z-index: 100;
+    width: 40px;
+    height: 40px;
+  }
+  &__block{
+    height: 100%;
+    &-img{
+      height: 100%;
+      width: 60%;
+      position: absolute;
+      object-fit: cover;
+      right: 0;
+      top: 0;
+    }
+    &-content{
+      background: linear-gradient(90deg, #000 40%, rgba(0, 0, 0, 0.2) 60%, rgba(0, 0, 0, 0) 60.23%);
+      height: 100%;
+      position: relative;
+    }
+    &-info{
+      width: 50%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      gap: 36px;
+      padding-left: 50px;
+      &-title{
+        font-family: 'Raleway', sans-serif;
+        font-weight: 400;
+        line-height: 150%;
+        color: white;
+      }
+      &-text{
+        font-family: 'Raleway', sans-serif;
+        //font-weight: 400;
+        font-size: 30px;
+        line-height: 120%;
+        color: white;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        overflow: hidden;
+        -webkit-line-clamp: 3;
+      }
+      &-descr{
+        font-family: 'Montserrat', sans-serif;
+        font-weight: 700;
+        font-size: 20px;
+        line-height: 150%;
+        color: rgba(255, 255, 255, 0.6);
+        display: flex;
+        align-items: center;
+        gap: 30px;
+      }
+    }
+  }
+}
